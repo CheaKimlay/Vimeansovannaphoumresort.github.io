@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="km">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ទំនាក់ទំនងយើង - វិមានសុវណ្ណភូមិ រីសត</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header role="banner">
+      <nav role="navigation" aria-label="ការរុករកចម្បង (Main Navigation)">
+        <h1>វិមានសុវណ្ណភូមិ រីសត</h1>
+        <ul>
+          <li><a href="index.html" accesskey="h" tabindex="0">ទំព័រដើម</a></li>
+          <li><a href="about.html" accesskey="a" tabindex="0">អំពីយើង</a></li>
+          <li>
+            <a href="contact.html" accesskey="c" tabindex="0">ទំនាក់ទំនង</a>
+          </li>
+        </ul>
+      </nav>
+    </header>
+
+    <main role="main" id="main-content">
+      <div class="content-wrapper">
+        <h2 id="form-heading">ទំនាក់ទំនងយើង</h2>
+        <p style="text-align: center; margin-bottom: 2rem; color: #666">
+          មានសំណួរ ឬចង់កក់បន្ទប់មែនទេ? សូមផ្ញើសារមកកាន់យើងខ្ញុំ!
+        </p>
+
+        <form action="#" method="POST" aria-labelledby="form-heading">
+          <div class="form-group">
+            <label for="name">ឈ្មោះពេញ</label>
+            <input
+              type="text"
+              id="name"
+              name="name"
+              placeholder="ឈ្មោះរបស់អ្នក"
+              required
+              aria-required="true"
+            />
+          </div>
+
+          <div class="form-group">
+            <label for="email">អាសយដ្ឋានអ៊ីមែល</label>
+            <input
+              type="email"
+              id="email"
+              name="email"
+              placeholder="yourname@example.com"
+              required
+              aria-required="true"
+            />
+          </div>
+
+          <div class="form-group">
+            <label for="message">សាររបស់អ្នក</label>
+            <textarea
+              id="message"
+              name="message"
+              rows="5"
+              placeholder="តើយើងអាចជួយអ្វីដល់អ្នកបានខ្លះ?"
+              required
+              aria-required="true"
+            ></textarea>
+          </div>
+
+          <button
+            type="submit"
+            aria-label="ផ្ញើសារមកកាន់យើងខ្ញុំ (Send message to us)"
+          >
+            ផ្ញើសារ
+          </button>
+        </form>
+      </div>
+    </main>
+
+    <footer role="contentinfo">
+      <p>&copy; 2026 វិមានសុវណ្ណភូមិ រីសត។ រក្សាសិទ្ធិគ្រប់យ៉ាង。</p>
+    </footer>
+  </body>
+</html>
